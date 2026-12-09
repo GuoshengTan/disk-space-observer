@@ -1,0 +1,2 @@
+dd9b1209a56e32176df8cfc0843878e54204deb31d9c6811c44b7fce3f690bfb  DiskSpaceObserver.exe
+d2a10879c081e96d83f13916c36eb146c86ae7e83afd6fb14fc03c0021a680d7  DiskSpaceObserver-v6.0.0-win-x64.zip

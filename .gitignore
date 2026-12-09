@@ -1,0 +1,17 @@
+# Personal configuration and disk inventories
+settings.ini
+rest-settings.ini
+**/监控数据/
+*.snapshot
+occupancy.bin
+scan.lock
+*.pending
+*.tmp
+*.log
+artifacts/
+# Editor / system files
+.vs/
+.idea/
+*.user
+Thumbs.db
+Desktop.ini
